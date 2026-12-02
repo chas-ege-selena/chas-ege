@@ -20,8 +20,8 @@
                         return;
                     }
                     let value = Number(prefix);
-                    if (value % 2 && value != number && result.indexOf(value) == -1) {
-                        result.push(value);
+                    if (value % 2 && value != number) {
+                        result.pushUnique(value);
                     }
                     return;
                 }
