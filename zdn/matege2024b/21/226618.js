@@ -44,7 +44,7 @@
         genAssert(firstAfter > lastBefore + 1, 'Выпавшие листы должны идти после последней страницы перед ними');
 
         let sheets = (firstAfter - lastBefore - 1) / 2;
-        genAssert(sheets >= 3 && sheets <= 160, 'Количество выпавших листов должно быть правдоподобным');
+        genAssert(sheets.mzhd(3, 160, 1), 'Количество выпавших листов должно быть правдоподобным');
 
         NAtask.setTask({
             text: 'Из книги выпало несколько идущих подряд листов. ' +
