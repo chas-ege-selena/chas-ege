@@ -18,13 +18,13 @@
         genAssert(newNumber >= 1, 'Новое число должно быть натуральным');
 
         let countWords = { 4: 'четырёх', 5: 'пяти', 6: 'шести', 7: 'семи', 8: 'восьми', 9: 'девяти', 10: 'десяти' };
-        let ordinalWords = ['пятого', 'шестого', 'седьмого', 'восьмого', 'девятого', 'десятого', 'одиннадцатого'];
-        let ordinalNeuter = ['пятое', 'шестое', 'седьмое', 'восьмое', 'девятое', 'десятое', 'одиннадцатое'];
+        let ordinalGenitive = ordinalNumber(count + 1, 'r', 0);
+        let ordinalNeuter = ordinalNumber(count + 1, 'i', 2);
 
         NAtask.setTask({
             text: 'Среднее арифметическое ' + countWords[count] + ' различных натуральных чисел равно ' +
-                '$' + oldAverage + '$. Среднее арифметическое этих чисел и ' + ordinalWords[count - 4] + ' числа равно ' +
-                '$' + newAverage + '$. Чему равно ' + ordinalNeuter[count - 4] + ' число?',
+                '$' + oldAverage + '$. Среднее арифметическое этих чисел и ' + ordinalGenitive + ' числа равно ' +
+                '$' + newAverage + '$. Чему равно ' + ordinalNeuter + ' число?',
             answers: newNumber,
         });
     }, 1000);
